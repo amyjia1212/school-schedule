@@ -75,5 +75,9 @@
   },
   "2027-01-04": {
     "noSchool": true
+  },
+  "2027-01-15": {
+    "noSchool": true,
+    "note": "teacher work day"
   }
 }
