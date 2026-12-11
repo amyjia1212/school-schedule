@@ -33,5 +33,10 @@
   "2026-12-16": {
     "pickup": "12:50",
     "note": "Finals Day 2"
+  },
+  "2026-12-17": {
+    "dropoff": "08:25",
+    "pickup": "12:50",
+    "note": "Finals Day 4"
   }
 }
