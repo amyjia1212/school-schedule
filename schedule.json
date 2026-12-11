@@ -24,5 +24,10 @@
   },
   "2026-11-27": {
     "noSchool": true
+  },
+  "2026-12-15": {
+    "dropoff": "10:40",
+    "pickup": "12:41",
+    "note": "Final Exams Day 1"
   }
 }
