@@ -42,5 +42,8 @@
   "2026-12-18": {
     "pickup": "12:50",
     "note": "Last day of finals!!"
+  },
+  "2026-12-21": {
+    "noSchool": true
   }
 }
